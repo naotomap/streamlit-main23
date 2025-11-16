@@ -1,0 +1,10 @@
+streamlit==1.38.0
+opencv-python-headless==4.10.0.84
+Pillow==10.4.0
+numpy==1.26.4
+requests==2.32.3
+google-cloud-vision==3.7.4
+google-api-core>=2.19.0
+scikit-image==0.24.0
+streamlit-image-coordinates==0.1.6
+streamlit-geolocation==0.0.10
